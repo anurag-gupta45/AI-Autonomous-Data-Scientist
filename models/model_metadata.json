@@ -1,0 +1,5 @@
+{
+    "problem_type": "Classification",
+    "model_name": "Logistic Regression",
+    "best_score": 1.0
+}
